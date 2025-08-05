@@ -1,0 +1,653 @@
+2025-07-25 17:12:49,431 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:12:49,432 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:12:49,432 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:12:57,069 - services.pgvector_service - ERROR - Database initialization failed: column "sentiment" does not exist
+
+2025-07-25 17:12:57,070 - news_pipeline - ERROR - 뉴스 파이프라인 초기화 실패: column "sentiment" does not exist
+
+2025-07-25 17:12:57,070 - main - WARNING - ⚠️ 뉴스 파이프라인 초기화 실패 (일부 기능 제한): column "sentiment" does not exist
+
+2025-07-25 17:12:57,073 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:21:04,689 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:21:04,690 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:21:04,691 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:21:08,523 - services.pgvector_service - ERROR - Database initialization failed: column "sentiment" does not exist
+
+2025-07-25 17:21:08,523 - news_pipeline - ERROR - 뉴스 파이프라인 초기화 실패: column "sentiment" does not exist
+
+2025-07-25 17:21:08,524 - main - WARNING - ⚠️ 뉴스 파이프라인 초기화 실패 (일부 기능 제한): column "sentiment" does not exist
+
+2025-07-25 17:21:08,526 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:23:14,705 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:23:14,707 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:23:14,707 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:23:18,196 - services.pgvector_service - ERROR - Database initialization failed: column "sentiment" does not exist
+
+2025-07-25 17:23:18,197 - news_pipeline - ERROR - 뉴스 파이프라인 초기화 실패: column "sentiment" does not exist
+
+2025-07-25 17:23:18,197 - main - WARNING - ⚠️ 뉴스 파이프라인 초기화 실패 (일부 기능 제한): column "sentiment" does not exist
+
+2025-07-25 17:23:18,198 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:23:46,246 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:23:46,247 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:23:46,247 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:23:49,789 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:23:49,790 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:23:49,790 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-25 17:23:49,791 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:24:27,009 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:24:31,847 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:24:31,876 - main - INFO - 💬 채팅 요청 수신: 비트코인 최신 뉴스...
+2025-07-25 17:24:31,876 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 비트코인 최신 뉴스...
+2025-07-25 17:24:32,475 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:24:32,478 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 비트코인 최신 뉴스
+2025-07-25 17:24:32,480 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:24:32,480 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:24:35,461 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:24:35,646 - services.pgvector_service - ERROR - Similar articles search failed: column "summary" does not exist
+LINE 2:                         SELECT id, title, summary, url, sour...
+                                                  ^
+
+2025-07-25 17:24:36,431 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:24:36,438 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 55자 응답
+2025-07-25 17:24:36,439 - main - INFO - ✅ 채팅 응답 생성 완료: 55자
+2025-07-25 17:25:57,226 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:25:57,227 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:25:57,227 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:26:00,743 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:26:00,744 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:26:00,744 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-25 17:26:00,744 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:28:00,728 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:28:00,729 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:28:00,729 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:28:04,654 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:28:04,654 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:28:04,655 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-25 17:28:04,655 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:28:33,190 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:28:36,857 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:28:36,864 - main - INFO - 💬 채팅 요청 수신: 최신 뉴스...
+2025-07-25 17:28:36,864 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 최신 뉴스...
+2025-07-25 17:28:37,746 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:28:37,751 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 암호화폐 최신 뉴스
+2025-07-25 17:28:37,753 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:28:37,754 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:28:40,437 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:28:40,540 - services.pgvector_service - ERROR - Similar articles search failed: operator does not exist: vector <=> numeric[]
+LINE 4:                                1 - (embedding <=> ARRAY[ -0....
+                                                      ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+
+2025-07-25 17:28:41,189 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:28:41,192 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 가장 인기 있는 암호화폐
+2025-07-25 17:28:41,193 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:28:41,194 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:28:44,208 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:28:44,352 - services.pgvector_service - ERROR - Similar articles search failed: operator does not exist: vector <=> numeric[]
+LINE 4:                                1 - (embedding <=> ARRAY[ -0....
+                                                      ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+
+2025-07-25 17:28:45,150 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:28:45,157 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 암호화폐 시장 동향
+2025-07-25 17:28:45,160 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:28:45,160 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:28:48,177 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:28:48,311 - services.pgvector_service - ERROR - Similar articles search failed: operator does not exist: vector <=> numeric[]
+LINE 4:                                1 - (embedding <=> ARRAY[ -0....
+                                                      ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+
+2025-07-25 17:28:48,313 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 51자 응답
+2025-07-25 17:28:48,313 - main - INFO - ✅ 채팅 응답 생성 완료: 51자
+2025-07-25 17:28:54,638 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:28:54,647 - main - INFO - 💬 채팅 요청 수신: 최신 코인 뉴스...
+2025-07-25 17:28:54,647 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 최신 코인 뉴스...
+2025-07-25 17:28:55,264 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:28:55,266 - langchain_service.tools.news_tools - INFO - 📅 최신 뉴스 조회 실행: 최신 코인 뉴스
+2025-07-25 17:28:55,267 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:28:55,268 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:28:57,870 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:28:59,038 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:28:59,041 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 52자 응답
+2025-07-25 17:28:59,042 - main - INFO - ✅ 채팅 응답 생성 완료: 52자
+2025-07-25 17:30:57,329 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:30:57,330 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:30:57,330 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:31:00,883 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:31:00,884 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:31:00,884 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-25 17:31:00,884 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:31:09,046 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:31:09,047 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:31:09,047 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:31:12,731 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:31:12,733 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:31:12,735 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-25 17:31:12,735 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:31:35,655 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:31:35,656 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:31:35,657 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:31:39,850 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:31:39,850 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:31:39,850 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-25 17:31:39,851 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:31:44,095 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:31:51,304 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:31:51,317 - main - INFO - 💬 채팅 요청 수신: 코인 최신 뉴스 알려줘...
+2025-07-25 17:31:51,317 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 코인 최신 뉴스 알려줘...
+2025-07-25 17:31:52,061 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:31:52,087 - langchain_service.tools.news_tools - INFO - 📅 최신 뉴스 조회 실행: 최신
+2025-07-25 17:31:52,092 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:31:52,092 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:31:55,069 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:31:55,925 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:31:55,929 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 52자 응답
+2025-07-25 17:31:55,930 - main - INFO - ✅ 채팅 응답 생성 완료: 52자
+2025-07-25 17:34:32,393 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:34:32,394 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:34:32,394 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:34:35,923 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:34:35,923 - __main__ - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:34:35,924 - __main__ - INFO - ==================================================
+2025-07-25 17:34:35,924 - __main__ - INFO - 뉴스 파이프라인 시작
+2025-07-25 17:34:35,925 - __main__ - INFO - ==================================================
+2025-07-25 17:34:35,925 - __main__ - INFO - 1단계: 뉴스 수집 시작
+2025-07-25 17:34:35,932 - services.news_collector - INFO - Collecting from RSS: coindesk
+2025-07-25 17:34:36,156 - services.news_collector - INFO - Collected 25 articles from coindesk
+2025-07-25 17:34:38,156 - services.news_collector - INFO - Collecting from RSS: cointelegraph
+2025-07-25 17:34:38,330 - services.news_collector - INFO - Collected 31 articles from cointelegraph
+2025-07-25 17:34:40,331 - services.news_collector - INFO - Collecting from RSS: bitcoin_magazine
+2025-07-25 17:34:40,900 - services.news_collector - INFO - Collected 0 articles from bitcoin_magazine
+2025-07-25 17:34:42,901 - services.news_collector - INFO - Collecting from RSS: decrypt
+2025-07-25 17:34:43,081 - services.news_collector - INFO - Collected 50 articles from decrypt
+2025-07-25 17:34:45,083 - services.news_collector - INFO - Total collected articles: 49
+2025-07-25 17:34:45,145 - services.news_collector - INFO - Saved 49 articles to cache
+2025-07-25 17:34:45,145 - __main__ - INFO - 총 49개 뉴스 수집 완료
+2025-07-25 17:34:45,147 - __main__ - INFO - 2단계: 뉴스 전처리 시작
+2025-07-25 17:34:45,150 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,151 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,152 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,152 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,154 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,155 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,156 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,157 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,157 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,158 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,158 - __main__ - INFO - 전처리 진행률: 10/49
+2025-07-25 17:34:45,159 - services.news_preprocessor - INFO - Article not crypto-related: Hulk Hogan, Ozzy memecoins soar as tributes roll i...
+2025-07-25 17:34:45,159 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,159 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,160 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,160 - services.news_preprocessor - INFO - Article not crypto-related: Lightning Network could nab 5% of stablecoin flows...
+2025-07-25 17:34:45,160 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,160 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,160 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,161 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,161 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,161 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,161 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,162 - __main__ - INFO - 전처리 진행률: 20/49
+2025-07-25 17:34:45,162 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,162 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,163 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,163 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,163 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,163 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,164 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,164 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,164 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,164 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,164 - __main__ - INFO - 전처리 진행률: 30/49
+2025-07-25 17:34:45,165 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,165 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,165 - services.news_preprocessor - INFO - Article not crypto-related: Trading platform WOO X pauses withdrawals after $1...
+2025-07-25 17:34:45,165 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,165 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,165 - services.news_preprocessor - INFO - Article not crypto-related: Arizona TikToker Sentenced for Aiding $17M North K...
+2025-07-25 17:34:45,166 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,166 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,166 - services.news_preprocessor - INFO - Article not crypto-related: New ChatGPT Agent Can Book, Browse, and Fill Forms...
+2025-07-25 17:34:45,166 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,166 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,166 - services.news_preprocessor - INFO - Article not crypto-related: Cognitions AI Developer Devin Eyes $10 Billion Val...
+2025-07-25 17:34:45,167 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,167 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,167 - __main__ - INFO - 전처리 진행률: 40/49
+2025-07-25 17:34:45,167 - services.news_preprocessor - INFO - Article not crypto-related: Why XRP Ledger Is a Different Network Than Last Ye...
+2025-07-25 17:34:45,167 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,167 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,168 - services.news_preprocessor - INFO - Article not crypto-related: Ripples Chris Larsen Has Moved $140 Million in XRP...
+2025-07-25 17:34:45,168 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,168 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,168 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,168 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,169 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,169 - services.news_preprocessor - INFO - Article not crypto-related: Will Hyperliquid Hit $69.69 Before September? The ...
+2025-07-25 17:34:45,169 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,169 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:34:45,169 - __main__ - INFO - 총 49개 뉴스 전처리 완료
+2025-07-25 17:34:45,169 - __main__ - INFO - 3단계: 데이터베이스 저장 시작
+2025-07-25 17:34:45,317 - services.pgvector_service - INFO - Article inserted: XRP Volatility Spikes With $105M in Longs Liquidat...
+2025-07-25 17:34:45,445 - services.pgvector_service - INFO - Article inserted: Bitcoin Slides to $115K as Dow Jones Rally Stalls ...
+2025-07-25 17:34:45,571 - services.pgvector_service - INFO - Article inserted: Ark Invest Dumps $12M Coinbase Shares After Loadin...
+2025-07-25 17:34:45,694 - services.pgvector_service - INFO - Article inserted: Volmexs Bitcoin and Ether Volatility Futures Top $...
+2025-07-25 17:34:45,840 - services.pgvector_service - INFO - Article inserted: Roman Storm Trial: Is Coding A Crime? The Tornado ...
+2025-07-25 17:34:45,980 - services.pgvector_service - INFO - Article inserted: Bitcoin Whale Bets $23.7M on BTC Rally to $200K by...
+2025-07-25 17:34:46,101 - services.pgvector_service - INFO - Article inserted: Elon Musks xAI Partners With Kalshi to Bring Grok ...
+2025-07-25 17:34:46,254 - services.pgvector_service - INFO - Article inserted: Polkadots DOT Bounces After 7% Decline...
+2025-07-25 17:34:46,406 - services.pgvector_service - INFO - Article inserted: Yuga Labs Bored Ape Yacht Club $9M Win Against Ryd...
+2025-07-25 17:34:46,512 - services.pgvector_service - INFO - Article inserted: Ether ETFs outpace Bitcoin for 6 straight days in ...
+2025-07-25 17:34:46,623 - services.pgvector_service - INFO - Article inserted: Hulk Hogan, Ozzy memecoins soar as tributes roll i...
+2025-07-25 17:34:46,719 - services.pgvector_service - INFO - Article inserted: Logan Paul cant blame CryptoZoo co-founders for co...
+2025-07-25 17:34:46,821 - services.pgvector_service - INFO - Article inserted: How to use ChatGPT Agent for crypto trading in 202...
+2025-07-25 17:34:46,910 - services.pgvector_service - INFO - Article inserted: Lightning Network could nab 5% of stablecoin flows...
+2025-07-25 17:34:47,013 - services.pgvector_service - INFO - Article inserted: Bitcoin tumbles below $116K in bloodbath for crypt...
+2025-07-25 17:34:47,125 - services.pgvector_service - INFO - Article inserted: Ether will knock on $4,000 and soon outperform Bit...
+2025-07-25 17:34:47,222 - services.pgvector_service - INFO - Article inserted: BitMine gobbles over $2B in ETH in 16 days amid tr...
+2025-07-25 17:34:47,316 - services.pgvector_service - INFO - Article inserted: Auction house Christies debuts crypto-only real es...
+2025-07-25 17:34:47,435 - services.pgvector_service - INFO - Article inserted: Ether vulnerable as meaningful unwinding on horizo...
+2025-07-25 17:34:47,541 - services.pgvector_service - INFO - Article inserted: US crypto legislation drives $4B surge in stableco...
+2025-07-25 17:34:47,652 - services.pgvector_service - INFO - Article inserted: Heres what happened in crypto today...
+2025-07-25 17:34:47,742 - services.pgvector_service - INFO - Article inserted: Ex-Gemini, Kraken exec appointed as CEO of crypto ...
+2025-07-25 17:34:47,846 - services.pgvector_service - INFO - Article inserted: MEV arbitrageurs on Ethereum increasingly centrali...
+2025-07-25 17:34:47,959 - services.pgvector_service - INFO - Article inserted: Bitcoin is losing its bullish momentum: Is a drop ...
+2025-07-25 17:34:48,059 - services.pgvector_service - INFO - Article inserted: XRP vs ETH: Which token is quietly outperforming i...
+2025-07-25 17:34:48,142 - services.pgvector_service - INFO - Article inserted: Ethereum core developer testifies in Roman Storm d...
+2025-07-25 17:34:48,245 - services.pgvector_service - INFO - Article inserted: Every family here is sick, say neighbors of Bitcoi...
+2025-07-25 17:34:48,333 - services.pgvector_service - INFO - Article inserted: DOGE news update: Treasury purchases may kickstart...
+2025-07-25 17:34:48,443 - services.pgvector_service - INFO - Article inserted: Fintech, crypto groups press Trump to protect open...
+2025-07-25 17:34:48,552 - services.pgvector_service - INFO - Article inserted: Ether to show Bitcoin leadership as BTC ETFs lose ...
+2025-07-25 17:34:48,665 - services.pgvector_service - INFO - Article inserted: Bitcoin consolidation expected to end with impulse...
+2025-07-25 17:34:48,775 - services.pgvector_service - INFO - Article inserted: Strategy expands preferred stock offering to $2B a...
+2025-07-25 17:34:48,862 - services.pgvector_service - INFO - Article inserted: Trading platform WOO X pauses withdrawals after $1...
+2025-07-25 17:34:48,980 - services.pgvector_service - INFO - Article inserted: Crypto Market Retreats Amid Record Liquidity and S...
+2025-07-25 17:34:49,079 - services.pgvector_service - INFO - Article inserted: Arizona TikToker Sentenced for Aiding $17M North K...
+2025-07-25 17:34:49,170 - services.pgvector_service - INFO - Article inserted: Nigeria Invites Stablecoin Startups, a Year After ...
+2025-07-25 17:34:49,273 - services.pgvector_service - INFO - Article inserted: New ChatGPT Agent Can Book, Browse, and Fill Forms...
+2025-07-25 17:34:49,385 - services.pgvector_service - INFO - Article inserted: BlackRocks Ethereum ETF Rockets to $10B, Third-Fas...
+2025-07-25 17:34:49,494 - services.pgvector_service - INFO - Article inserted: Cognitions AI Developer Devin Eyes $10 Billion Val...
+2025-07-25 17:34:49,581 - services.pgvector_service - INFO - Article inserted: Bitcoin Could Hit $150K This Year, Says Mike Novog...
+2025-07-25 17:34:49,691 - services.pgvector_service - INFO - Article inserted: Why XRP Ledger Is a Different Network Than Last Ye...
+2025-07-25 17:34:49,797 - services.pgvector_service - INFO - Article inserted: Ethereum Treasury Firm Buys $5M CryptoPunkAnd Is B...
+2025-07-25 17:34:49,898 - services.pgvector_service - INFO - Article inserted: Ripples Chris Larsen Has Moved $140 Million in XRP...
+2025-07-25 17:34:49,992 - services.pgvector_service - INFO - Article inserted: Tom Lees BitMine Now Largest Corporate Ethereum Tr...
+2025-07-25 17:34:50,101 - services.pgvector_service - INFO - Article inserted: Myriad Moves: Will SharpLink Buy More Ethereum? An...
+2025-07-25 17:34:50,216 - services.pgvector_service - INFO - Article inserted: After Nearly Dying, Former UFC Star Ben Askren Pro...
+2025-07-25 17:34:50,313 - services.pgvector_service - INFO - Article inserted: Senate Will End Up Passing House Version of Crypto...
+2025-07-25 17:34:50,415 - services.pgvector_service - INFO - Article inserted: Will Hyperliquid Hit $69.69 Before September? The ...
+2025-07-25 17:34:50,522 - services.pgvector_service - INFO - Article inserted: Ethena to Bring $1.5 Billion USDtb Stablecoin to U...
+2025-07-25 17:34:50,523 - services.pgvector_service - INFO - Successfully inserted 49/49 articles
+2025-07-25 17:34:50,525 - __main__ - INFO - 총 49개 뉴스 저장 완료
+2025-07-25 17:34:50,525 - __main__ - INFO - ==================================================
+2025-07-25 17:34:50,526 - __main__ - INFO - 뉴스 파이프라인 완료
+2025-07-25 17:34:50,526 - __main__ - INFO - 실행 시간: 14.60초
+2025-07-25 17:34:50,526 - __main__ - INFO - 수집: 49개
+2025-07-25 17:34:50,526 - __main__ - INFO - 전처리: 49개
+2025-07-25 17:34:50,526 - __main__ - INFO - 저장: 49개
+2025-07-25 17:34:50,526 - __main__ - INFO - ==================================================
+2025-07-25 17:35:05,319 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:35:05,320 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:35:05,320 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:35:08,870 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:35:08,870 - __main__ - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:35:08,871 - __main__ - INFO - 증분 업데이트 시작 (최근 6시간)
+2025-07-25 17:35:08,871 - __main__ - INFO - ==================================================
+2025-07-25 17:35:08,872 - __main__ - INFO - 뉴스 파이프라인 시작
+2025-07-25 17:35:08,872 - __main__ - INFO - ==================================================
+2025-07-25 17:35:08,872 - __main__ - INFO - 1단계: 뉴스 수집 시작
+2025-07-25 17:35:08,872 - services.news_collector - INFO - Collecting from RSS: coindesk
+2025-07-25 17:35:09,076 - services.news_collector - INFO - Collected 25 articles from coindesk
+2025-07-25 17:35:11,076 - services.news_collector - INFO - Collecting from RSS: cointelegraph
+2025-07-25 17:35:11,231 - services.news_collector - INFO - Collected 31 articles from cointelegraph
+2025-07-25 17:35:13,232 - services.news_collector - INFO - Collecting from RSS: bitcoin_magazine
+2025-07-25 17:35:13,644 - services.news_collector - INFO - Collected 0 articles from bitcoin_magazine
+2025-07-25 17:35:15,645 - services.news_collector - INFO - Collecting from RSS: decrypt
+2025-07-25 17:35:15,850 - services.news_collector - INFO - Collected 50 articles from decrypt
+2025-07-25 17:35:17,851 - services.news_collector - INFO - Total collected articles: 0
+2025-07-25 17:35:17,852 - __main__ - INFO - 총 0개 뉴스 수집 완료
+2025-07-25 17:35:17,852 - __main__ - WARNING - 수집된 뉴스가 없습니다
+2025-07-25 17:35:27,311 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:35:27,312 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:35:27,312 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:35:30,788 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:35:30,789 - __main__ - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:35:30,789 - __main__ - INFO - 증분 업데이트 시작 (최근 24시간)
+2025-07-25 17:35:30,790 - __main__ - INFO - ==================================================
+2025-07-25 17:35:30,790 - __main__ - INFO - 뉴스 파이프라인 시작
+2025-07-25 17:35:30,790 - __main__ - INFO - ==================================================
+2025-07-25 17:35:30,790 - __main__ - INFO - 1단계: 뉴스 수집 시작
+2025-07-25 17:35:30,790 - services.news_collector - INFO - Collecting from RSS: coindesk
+2025-07-25 17:35:30,991 - services.news_collector - INFO - Collected 25 articles from coindesk
+2025-07-25 17:35:32,992 - services.news_collector - INFO - Collecting from RSS: cointelegraph
+2025-07-25 17:35:33,135 - services.news_collector - INFO - Collected 31 articles from cointelegraph
+2025-07-25 17:35:35,135 - services.news_collector - INFO - Collecting from RSS: bitcoin_magazine
+2025-07-25 17:35:35,507 - services.news_collector - INFO - Collected 0 articles from bitcoin_magazine
+2025-07-25 17:35:37,508 - services.news_collector - INFO - Collecting from RSS: decrypt
+2025-07-25 17:35:37,997 - services.news_collector - INFO - Collected 50 articles from decrypt
+2025-07-25 17:35:39,998 - services.news_collector - INFO - Total collected articles: 49
+2025-07-25 17:35:40,000 - __main__ - INFO - 총 49개 뉴스 수집 완료
+2025-07-25 17:35:40,001 - __main__ - INFO - 2단계: 뉴스 전처리 시작
+2025-07-25 17:35:40,009 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,011 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,012 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,013 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,014 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,015 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,015 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,016 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,016 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,017 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,017 - __main__ - INFO - 전처리 진행률: 10/49
+2025-07-25 17:35:40,017 - services.news_preprocessor - INFO - Article not crypto-related: Hulk Hogan, Ozzy memecoins soar as tributes roll i...
+2025-07-25 17:35:40,017 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,018 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,018 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,018 - services.news_preprocessor - INFO - Article not crypto-related: Lightning Network could nab 5% of stablecoin flows...
+2025-07-25 17:35:40,018 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,019 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,019 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,019 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,019 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,020 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,020 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,020 - __main__ - INFO - 전처리 진행률: 20/49
+2025-07-25 17:35:40,020 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,021 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,021 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,021 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,021 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,021 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,022 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,022 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,022 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,022 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,023 - __main__ - INFO - 전처리 진행률: 30/49
+2025-07-25 17:35:40,023 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,023 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,023 - services.news_preprocessor - INFO - Article not crypto-related: Trading platform WOO X pauses withdrawals after $1...
+2025-07-25 17:35:40,023 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,024 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,024 - services.news_preprocessor - INFO - Article not crypto-related: Arizona TikToker Sentenced for Aiding $17M North K...
+2025-07-25 17:35:40,024 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,025 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,025 - services.news_preprocessor - INFO - Article not crypto-related: New ChatGPT Agent Can Book, Browse, and Fill Forms...
+2025-07-25 17:35:40,025 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,025 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,025 - services.news_preprocessor - INFO - Article not crypto-related: Cognitions AI Developer Devin Eyes $10 Billion Val...
+2025-07-25 17:35:40,025 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,025 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,025 - __main__ - INFO - 전처리 진행률: 40/49
+2025-07-25 17:35:40,026 - services.news_preprocessor - INFO - Article not crypto-related: Why XRP Ledger Is a Different Network Than Last Ye...
+2025-07-25 17:35:40,026 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,026 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,026 - services.news_preprocessor - INFO - Article not crypto-related: Ripples Chris Larsen Has Moved $140 Million in XRP...
+2025-07-25 17:35:40,026 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,026 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,026 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,026 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,026 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,027 - services.news_preprocessor - INFO - Article not crypto-related: Will Hyperliquid Hit $69.69 Before September? The ...
+2025-07-25 17:35:40,027 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,028 - services.news_preprocessor - WARNING - OpenAI API key not found. Using basic summarization.
+2025-07-25 17:35:40,028 - __main__ - INFO - 총 49개 뉴스 전처리 완료
+2025-07-25 17:35:40,028 - __main__ - INFO - 3단계: 데이터베이스 저장 시작
+2025-07-25 17:35:40,058 - services.pgvector_service - INFO - Article already exists: https://www.coindesk.com/markets/2025/07/25/xrp-volatility-spikes-with-usd105m-in-longs-liquidated-amid-etf-jitters
+2025-07-25 17:35:40,092 - services.pgvector_service - INFO - Article already exists: https://www.coindesk.com/markets/2025/07/25/bitcoin-slides-to-usd115k-as-dow-jones-rally-stalls-at-december-january-high
+2025-07-25 17:35:40,121 - services.pgvector_service - INFO - Article already exists: https://www.coindesk.com/business/2025/07/25/ark-invest-dumps-usd12m-coinbase-shares-after-loading-up-on-ether-treasury-firm-bitmine
+2025-07-25 17:35:40,156 - services.pgvector_service - INFO - Article already exists: https://www.coindesk.com/markets/2025/07/25/volmex-s-bitcoin-and-ether-volatility-futures-volume-tops-usd10m-in-first-month-as-traders-look-beyond-price
+2025-07-25 17:35:40,185 - services.pgvector_service - INFO - Article already exists: https://www.coindesk.com/policy/2025/07/24/roman-storm-trial-is-coding-a-crime-the-tornado-cash-court-battle-intensifies
+2025-07-25 17:35:40,220 - services.pgvector_service - INFO - Article already exists: https://www.coindesk.com/markets/2025/07/25/bitcoin-whale-wagers-usd23-7m-on-btc-rally-to-usd140k-usd200-k-by-year-end
+2025-07-25 17:35:40,248 - services.pgvector_service - INFO - Article already exists: https://www.coindesk.com/markets/2025/07/24/elon-musk-s-xai-partners-with-kalshi-to-bring-grok-to-prediction-markets
+2025-07-25 17:35:40,277 - services.pgvector_service - INFO - Article already exists: https://www.coindesk.com/markets/2025/07/24/polkadot-s-dot-bounces-after-7-decline
+2025-07-25 17:35:40,312 - services.pgvector_service - INFO - Article already exists: https://www.coindesk.com/policy/2025/07/24/yuga-labs-bored-ape-yacht-club-usd9m-win-against-ryder-ripps-overturned-must-better-prove-trademark-infringement
+2025-07-25 17:35:40,346 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/us-ether-etfs-flip-bitcoin-counterparts-6-days-in-a-row?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,373 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/hulk-hogan-ozzy-osbourne-memecoins-surge-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,384 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/logan-paul-shouldnt-blame-cryptozoo-founders-judge-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,394 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/how-to-use-chatgpt-agent-for-crypto-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,405 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/lightning-network-5-percent-stablecoin-volume-voltage-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,415 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/crypto-longs-liquidated-market-downturn-bitcoin-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,449 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/ether-price-4k-surge-outperform-bitcoin-galaxy-digital-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,460 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/bitmine-is-largest-ether-holder-after-16-day-blitz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,470 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/christies-makes-crypto-real-estate-team-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,481 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/ether-price-vulnerable-unwinding-weth-borrowing-crypto-analyst?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,491 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/us-crypto-legislation-4b-surge-stablecoin-supply?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,502 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,526 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/ji-hun-kim-ceo-crypto-council-innovation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,538 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/mev-arbitrageurs-ethereum-centralized?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,558 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/bitcoin-is-losing-its-bullish-momentum-is-a-drop-to-dollar115k-next?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,569 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/xrp-vs-eth-which-token-is-quietly-outperforming-in-whale-fueled-rallies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,607 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/ethereum-core-developer-testifies-roman-storm?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,641 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/granbury-texas-mara-bitcoin-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,670 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/doge-news-update-treasury-purchases-may-kickstart-rally-to-dollar0-29?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,680 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/fintech-groups-trump-open-banking-banks-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,715 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/ether-show-bitcoin-leadership-btc-etfs-lose-285m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,725 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/bitcoin-consolidation-expected-to-end-with-impulse-move-to-dollar135k-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,746 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/strategy-raises-2b-preferred-stock-bitcoin-rally?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,783 - services.pgvector_service - INFO - Article already exists: https://cointelegraph.com/news/woo-x-pauses-withdrawals-14-million-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2025-07-25 17:35:40,794 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331773/crypto-market-retreats-amid-record-liquidity-froth
+2025-07-25 17:35:40,805 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331771/arizona-tiktoker-sentenced-17m-north-korean-worker-scheme
+2025-07-25 17:35:40,825 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331751/nigeria-invites-stablecoin-startups-year-after-binance-crackdown
+2025-07-25 17:35:40,860 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331756/chatgpt-agent-book-browse-fill-forms-just
+2025-07-25 17:35:40,870 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331582/blackrocks-ethereum-etf-rockets-10b-third-fastest-history
+2025-07-25 17:35:40,908 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331723/cognition-devin-10-billion-valuation
+2025-07-25 17:35:40,938 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331711/bitcoin-could-hit-150k-this-year-mike-novogratz-ethereum-outperform
+2025-07-25 17:35:40,973 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331717/why-xrp-ledger-different-network-than-last-year-analyst
+2025-07-25 17:35:40,983 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331720/ethereum-treasury-firm-buys-5m-cryptopunk-borrowing-stablecoins
+2025-07-25 17:35:40,994 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331659/ripples-chris-larsen-moved-140-million-xrp-exchanges-record-surge
+2025-07-25 17:35:41,004 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331677/tom-lees-bitmine-largest-corporate-ethereum-treasury-2-1-billion-eth
+2025-07-25 17:35:41,015 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331676/myriad-moves-will-sharplink-buy-more-ethereum-pump-vs-fartcoin
+2025-07-25 17:35:41,046 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331667/ben-askren-ufc-mma-funky-meme-coin
+2025-07-25 17:35:41,084 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331665/senate-pass-house-version-crypto-market-structure-tom-emmer
+2025-07-25 17:35:41,096 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331625/hyperliquid-hype-69-september-myriad-odds
+2025-07-25 17:35:41,126 - services.pgvector_service - INFO - Article already exists: https://decrypt.co/331624/ethena-labs-bring-usdtb-stablecoin-us-anchorage-digital
+2025-07-25 17:35:41,127 - services.pgvector_service - INFO - Successfully inserted 0/49 articles
+2025-07-25 17:35:41,128 - __main__ - INFO - 총 0개 뉴스 저장 완료
+2025-07-25 17:35:41,129 - __main__ - INFO - ==================================================
+2025-07-25 17:35:41,129 - __main__ - INFO - 뉴스 파이프라인 완료
+2025-07-25 17:35:41,129 - __main__ - INFO - 실행 시간: 10.34초
+2025-07-25 17:35:41,129 - __main__ - INFO - 수집: 49개
+2025-07-25 17:35:41,129 - __main__ - INFO - 전처리: 49개
+2025-07-25 17:35:41,129 - __main__ - INFO - 저장: 0개
+2025-07-25 17:35:41,129 - __main__ - INFO - ==================================================
+2025-07-25 17:36:06,743 - services.news_collector - INFO - Redis connected successfully
+2025-07-25 17:36:06,744 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:36:06,744 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:36:10,200 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:36:10,201 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-25 17:36:10,203 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-25 17:36:10,204 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-25 17:36:18,630 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:36:18,653 - main - INFO - 💬 채팅 요청 수신: 코인 관련 최근 기사 알려줘...
+2025-07-25 17:36:18,653 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 코인 관련 최근 기사 알려줘...
+2025-07-25 17:36:19,395 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:36:19,401 - langchain_service.tools.news_tools - INFO - 📅 최신 뉴스 조회 실행: 최신
+2025-07-25 17:36:19,403 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-25 17:36:19,404 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-25 17:36:22,034 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-25 17:36:22,055 - langchain_service.tools.news_tools - INFO - ✅ 최신 뉴스 조회 완료: 5개 결과
+2025-07-25 17:36:25,001 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 17:36:25,009 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 292자 응답
+2025-07-25 17:36:25,010 - main - INFO - ✅ 채팅 응답 생성 완료: 292자
+2025-07-28 10:08:04,132 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 10:08:04,134 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-28 10:08:04,135 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-28 10:08:08,252 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-28 10:08:08,253 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 10:08:08,253 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 10:08:08,253 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 10:08:17,735 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:08:21,372 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:08:21,399 - main - INFO - 💬 채팅 요청 수신: 비트코인 가격...
+2025-07-28 10:08:21,400 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 비트코인 가격...
+2025-07-28 10:08:21,593 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-07-28 10:08:21,593 - openai._base_client - INFO - Retrying request to /chat/completions in 0.393038 seconds
+2025-07-28 10:08:22,748 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:08:22,753 - langchain_service.tools.price_tools - INFO - 💰 가격 조회 실행: BTC
+2025-07-28 10:08:22,754 - langchain_service.tools.price_tools - INFO - 🔄 Redis 캐싱을 통한 가격 조회: BTC
+2025-07-28 10:08:22,779 - services.redis_price_service - INFO - ✅ Redis 연결 성공
+2025-07-28 10:08:22,781 - services.redis_price_service - INFO - 🔄 API 호출: BTC
+2025-07-28 10:08:23,151 - langchain_service.tools.price_tools - INFO - ✅ Redis 캐싱 가격 조회 완료: BTC
+2025-07-28 10:08:24,710 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:08:24,715 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 171자 응답
+2025-07-28 10:08:24,716 - main - INFO - ✅ 채팅 응답 생성 완료: 171자
+2025-07-28 10:08:28,419 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:08:28,437 - main - INFO - 💬 채팅 요청 수신: 비트코인 뉴스...
+2025-07-28 10:08:28,437 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 비트코인 뉴스...
+2025-07-28 10:08:29,015 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:08:29,020 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 비트코인
+2025-07-28 10:08:29,023 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-28 10:08:29,024 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-28 10:08:32,051 - services.pgvector_service - INFO - Database initialized successfully
+2025-07-28 10:08:32,291 - services.pgvector_service - ERROR - Similar articles search failed: operator does not exist: vector <=> numeric[]
+LINE 4:                                1 - (embedding <=> ARRAY[ -0....
+                                                      ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+
+2025-07-28 10:08:33,091 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:08:33,093 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 40자 응답
+2025-07-28 10:08:33,094 - main - INFO - ✅ 채팅 응답 생성 완료: 40자
+2025-07-28 10:21:53,774 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 10:21:53,775 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-28 10:21:53,775 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-28 10:21:57,342 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 10:21:57,357 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 10:21:57,357 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 10:21:57,358 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 10:21:57,358 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 10:22:11,957 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:22:19,186 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:22:19,209 - main - INFO - 💬 채팅 요청 수신: 최신 비트코인 뉴스 알려줘...
+2025-07-28 10:22:19,210 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 최신 비트코인 뉴스 알려줘...
+2025-07-28 10:22:20,013 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:22:20,017 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 비트코인 최신 뉴스
+2025-07-28 10:22:20,019 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-28 10:22:20,020 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-28 10:22:22,641 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 10:22:22,660 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 10:22:22,781 - services.dual_db_service - ERROR - Similar articles search failed: operator does not exist: vector <=> numeric[]
+LINE 4:                                1 - (embedding <=> ARRAY[ -0....
+                                                      ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+
+2025-07-28 10:22:23,634 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:22:23,639 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 66자 응답
+2025-07-28 10:22:23,640 - main - INFO - ✅ 채팅 응답 생성 완료: 66자
+2025-07-28 10:33:04,589 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 10:33:04,590 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-28 10:33:04,590 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-28 10:33:08,125 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 10:33:08,147 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 10:33:08,148 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 10:33:08,149 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 10:33:08,149 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 10:33:24,931 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:33:24,980 - main - INFO - 💬 채팅 요청 수신: 비트코인 최신 뉴스 알려줘...
+2025-07-28 10:33:24,981 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 비트코인 최신 뉴스 알려줘...
+2025-07-28 10:33:25,589 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:33:25,593 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 비트코인 최신 뉴스
+2025-07-28 10:33:25,597 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-07-28 10:33:25,597 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-07-28 10:33:28,304 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 10:33:28,314 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 10:33:28,426 - services.dual_db_service - ERROR - Similar articles search failed: operator does not exist: vector <=> numeric[]
+LINE 4:                                1 - (embedding <=> ARRAY[ -0....
+                                                      ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+
+2025-07-28 10:33:29,417 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 10:33:29,419 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 45자 응답
+2025-07-28 10:33:29,420 - main - INFO - ✅ 채팅 응답 생성 완료: 45자
+2025-07-28 10:59:37,365 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 10:59:37,566 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 10:59:37,725 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 10:59:37,726 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 10:59:37,726 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 10:59:37,726 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 11:00:28,171 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 11:00:33,554 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 11:00:33,577 - main - INFO - 💬 채팅 요청 수신: 비트코인 최신 뉴스 알려줘...
+2025-07-28 11:00:33,577 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 비트코인 최신 뉴스 알려줘...
+2025-07-28 11:00:34,289 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 11:00:34,295 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 비트코인 최신 뉴스
+2025-07-28 11:00:34,554 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 11:00:34,598 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 11:00:34,989 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-07-28 11:00:35,094 - services.dual_db_service - ERROR - Similar articles search failed: operator does not exist: vector <=> numeric[]
+LINE 4:                                1 - (embedding <=> ARRAY[ -0....
+                                                      ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+
+2025-07-28 11:00:36,419 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 11:00:36,424 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 55자 응답
+2025-07-28 11:00:36,425 - main - INFO - ✅ 채팅 응답 생성 완료: 55자
+2025-07-28 11:02:04,513 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 11:02:04,725 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 11:02:04,761 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 11:02:04,761 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 11:02:04,761 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 11:02:04,762 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 11:02:20,348 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 11:02:20,577 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 11:02:20,615 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 11:02:20,615 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 11:02:20,616 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 11:02:20,616 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 11:05:01,021 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 11:05:01,267 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 11:05:01,309 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 11:05:01,309 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 11:05:01,309 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 11:05:01,309 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 11:06:12,779 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 11:06:12,990 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 11:06:13,029 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 11:06:13,030 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 11:06:13,030 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 11:06:13,030 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 11:56:06,270 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 11:56:06,523 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 11:56:06,562 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 11:56:06,562 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 11:56:06,562 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 11:56:06,563 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 11:56:20,436 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 11:56:24,434 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 11:56:24,462 - main - INFO - 💬 채팅 요청 수신: 비트코인 최신 뉴스...
+2025-07-28 11:56:24,462 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 비트코인 최신 뉴스...
+2025-07-28 11:56:25,237 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 11:56:25,239 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 비트코인 최신 뉴스
+2025-07-28 11:56:25,538 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 11:56:25,578 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 11:56:26,321 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-07-28 11:56:26,693 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 11:56:26,730 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 11:56:26,761 - langchain_service.tools.news_tools - ERROR - 기존 테이블 검색 실패: name 'RealDictCursor' is not defined
+2025-07-28 11:56:27,548 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 11:56:27,558 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 42자 응답
+2025-07-28 11:56:27,558 - main - INFO - ✅ 채팅 응답 생성 완료: 42자
+2025-07-28 12:05:03,538 - services.news_collector - INFO - Redis connected successfully
+2025-07-28 12:05:03,756 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 12:05:03,792 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 12:05:03,793 - news_pipeline - INFO - 뉴스 파이프라인 초기화 완료
+2025-07-28 12:05:03,793 - main - INFO - ✅ 뉴스 파이프라인 초기화 완료
+2025-07-28 12:05:03,793 - main - INFO - 🎉 LangChain 서비스 초기화 완료!
+2025-07-28 12:05:09,222 - langchain_service.services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 12:05:09,264 - langchain_service.services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 12:05:10,137 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 12:05:14,098 - langchain_service.services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 12:05:14,135 - langchain_service.services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 12:05:15,229 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 12:05:15,267 - main - INFO - 💬 채팅 요청 수신: 비트코인 뉴스 알려줘...
+2025-07-28 12:05:15,267 - langchain_service.services.chatbot_agent - INFO - 💬 메시지 처리 시작: 비트코인 뉴스 알려줘...
+2025-07-28 12:05:16,242 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 12:05:16,249 - langchain_service.tools.news_tools - INFO - 📰 뉴스 검색 실행: 비트코인
+2025-07-28 12:05:16,514 - services.dual_db_service - INFO - PgVector database initialized successfully
+2025-07-28 12:05:16,553 - services.dual_db_service - INFO - PostgreSQL database initialized successfully
+2025-07-28 12:05:16,883 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-07-28 12:05:16,942 - langchain_service.tools.news_tools - INFO - ✅ 뉴스 검색 완료: 2개 결과
+2025-07-28 12:05:18,509 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 12:05:18,516 - langchain_service.services.chatbot_agent - INFO - ✅ 메시지 처리 완료: 205자 응답
+2025-07-28 12:05:18,517 - main - INFO - ✅ 채팅 응답 생성 완료: 205자
